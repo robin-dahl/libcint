@@ -124,6 +124,14 @@
 (gen-cint "grad1.c"
   '("int1e_ipovlp"              (nabla \|))
   '("int1e_ovlpip"              (\| nabla))
+  ; Nuclear-center derivatives of ket-centered Cartesian moments.  The -1
+  ; converts libcint's electronic-coordinate nabla to a center derivative.
+  ; On the ket, "nabla r ..." differentiates the complete raised polynomial,
+  ; including the derivative of the moving j-shell origin.
+  '("int1e_ipr_origj"           (-1 nabla \| r))
+  '("int1e_r_origj_ip"          (-1 \| nabla r))
+  '("int1e_iprr_origj"          (-1 nabla \| r r))
+  '("int1e_rr_origj_ip"         (-1 \| nabla r r))
   '("int1e_ipkin"               (.5 nabla \| p dot p))
   '("int1e_kinip"               (.5 \| p dot p nabla))
   '("int1e_ipnuc"               (nabla \| nuc \|))
