@@ -976,6 +976,11 @@ extern CINTIntegralFunction int2e_ipvip1ipvip2_cart;
 extern CINTIntegralFunction int2e_ipvip1ipvip2_sph;
 extern CINTIntegralFunction int2e_ipvip1ipvip2_spinor;
 
+/* (i j|R12 |k) */
+extern CINTOptimizerFunction int3c2e_optimizer;
+extern CINTIntegralFunction int3c2e_cart;
+extern CINTIntegralFunction int3c2e_sph;
+
 /* (NABLA i j|R12 |k) */
 extern CINTOptimizerFunction int3c2e_ip1_optimizer;
 extern CINTIntegralFunction int3c2e_ip1_cart;
@@ -1077,6 +1082,11 @@ extern CINTOptimizerFunction int3c1e_p2_optimizer;
 extern CINTIntegralFunction int3c1e_p2_cart;
 extern CINTIntegralFunction int3c1e_p2_sph;
 extern CINTIntegralFunction int3c1e_p2_spinor;
+
+/* 3-center 1-electron integral <(i) (j) |RINV| (k)> */
+extern CINTOptimizerFunction int3c1e_rinv_optimizer;
+extern CINTIntegralFunction int3c1e_rinv_cart;
+extern CINTIntegralFunction int3c1e_rinv_sph;
 
 /* 3-center 1-electron integral <(P i) (j) (k)> */
 extern CINTOptimizerFunction int3c1e_iprinv_optimizer;
