@@ -1166,6 +1166,9 @@ extern CINTIntegralFunction int1e_ipipipiprinv_cart;
 extern CINTIntegralFunction int1e_ipipipiprinv_sph;
 extern CINTIntegralFunction int1e_ipipipiprinv_spinor;
 
+/* <i| 1/r_{grids} |j> */
+extern CINTIntegralFunction int1e_grids_sph;
+
 /* <NABLA i| 1/r_{grids} |j> */
 extern CINTOptimizerFunction int1e_grids_ip_optimizer;
 extern CINTIntegralFunction int1e_grids_ip_cart;
